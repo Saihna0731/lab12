@@ -7,6 +7,5 @@
 | `Lab12_MDP.ipynb` | Алхам 1-8 |
 | `Lab12_extra.ipynb` | Нэмэлт даалгавар 12.8, 12.9 |
 | `lab.py` | Алхам 1: орчин шалгах, шүхрийн жишээ |
-| `report.pdf` | Лабораторийн тайлан |
 
 Ажиллуулах: `pip install numpy matplotlib jupyter`, дараа нь notebook-ийг нээж бүх cell-ийг ажиллуулна.
